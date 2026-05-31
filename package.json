@@ -1,0 +1,12 @@
+{
+  "name": "devops-cicd-project",
+  "version": "1.0.0",
+  "description": "Node.js web app deployed using Docker, Kubernetes, AWS ECR, EC2 Minikube and GitHub Actions CI/CD",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2"
+  }
+}
