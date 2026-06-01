@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: devops-cicd-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: devops-cicd-app
+  template:
+    metadata:
+      labels:
+        app: devops-cicd-app
+    spec:
+      containers:
+      - name: devops-cicd-app
+        image: 149051627957.dkr.ecr.us-east-1.amazonaws.com/devops-cicd-project:latest
+        ports:
+        - containerPort: 3000
