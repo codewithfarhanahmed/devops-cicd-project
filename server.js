@@ -42,7 +42,7 @@ app.get("/", (req, res) => {
 
         <body>
             <div class="card">
-                <h1>DevOps CI/CD Project</h1>
+                <h1>DevOps CI/CD Project v2</h1>
 
                 <p><b>Timestamp:</b> ${new Date()}</p>
 
