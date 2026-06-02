@@ -11,7 +11,7 @@ app.get("/", (req, res) => {
     res.send(`
         <html>
         <head>
-            <title>DevOps CI/CD Project</title>
+            <title>DevOps CI/CD Project v2</title>
             <style>
                 body{
                     font-family: Arial;
